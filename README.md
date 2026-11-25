@@ -14,8 +14,8 @@ python3 -m http.server 8000
 
 ## 发布到 GitHub Pages
 
-1. 在 GitHub 创建公开仓库，名称必须为 `chenglin-wu.github.io`。
-2. 将本目录的文件推送到仓库的 `main` 分支根目录。
+1. 在 GitHub 创建**空的公开仓库**，名称必须为 `chenglin-wu.github.io`。创建时不要勾选初始化 README、`.gitignore` 或许可证；这些文件已在本地准备好。
+2. 本地已配置 `origin` 为 `https://github.com/chenglin-wu/chenglin-wu.github.io.git`。登录 GitHub 后，在本目录运行 `git push -u origin main`。
 3. 打开仓库 **Settings → Pages**，将 **Build and deployment → Source** 设为 **Deploy from a branch**，分支选择 `main`，目录选择 `/ (root)`，保存。
 4. GitHub Pages 完成部署后，访问 `https://chenglin-wu.github.io/`。
 
