@@ -14,12 +14,10 @@ Then visit `http://localhost:8000/`.
 
 ## Publish with GitHub Pages
 
-1. The site source is hosted in the public repository [`chenglin-wu/github.io`](https://github.com/chenglin-wu/github.io).
+1. The site source is hosted in the public repository [`chenglin-wu/chenglin-wu.github.io`](https://github.com/chenglin-wu/chenglin-wu.github.io).
 2. Push updates to its `main` branch with `git push origin main`.
 3. Open the repository's **Settings → Pages**. Under **Build and deployment**, select **Deploy from a branch**, then choose `main` and `/ (root)`. Save the settings.
-4. Once deployment finishes, visit `https://chenglin-wu.github.io/github.io/`.
-
-For a root-level address (`https://chenglin-wu.github.io/`), rename the repository to `chenglin-wu.github.io` in its settings and verify the Pages configuration again.
+4. Once deployment finishes, visit `https://chenglin-wu.github.io/`.
 
 ## Edit the site
 
